@@ -186,7 +186,7 @@ pip install -r requirements.txt
 Crie o banco no PostgreSQL:
 
 ```sql
-CREATE DATABASE vetorflow;
+CREATE DATABASE Primora;
 ```
 
 Em seguida, configure as credenciais de acesso em `config/settings.py` (bloco `DATABASES`) ou no arquivo de variáveis de ambiente do projeto.
