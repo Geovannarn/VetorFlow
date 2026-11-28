@@ -114,13 +114,35 @@ Extração  →  Transformação  →  Enriquecimento  →  Carga  →  API e In
 ## Estrutura de pastas
 
 ```
+
 VetorFlow/
-├── config/                   Configurações do projeto Django (settings, urls)
-├── docs/                     Documentação técnica
-│   └── imagens/              Capturas de tela utilizadas neste README
-├── manage.py
-├── requirements.txt
-└── README.md
+│
+├── api/                    Implementação da API REST
+├── audit/                  Registro e rastreabilidade das operações
+├── benchmark/              Testes e análises de desempenho
+├── config/                 Configurações do projeto Django
+├── data/                   Arquivos e dados utilizados no processamento
+├── database/               Operações de persistência e acesso ao banco de dados
+├── docs/                   Documentação técnica do projeto
+│   └── imagens/            Capturas de tela utilizadas na documentação
+├── frontend/               Interface web do sistema
+├── integrations/           Integrações com serviços externos
+├── neighborhood/           Normalização e resolução de bairros
+├── normalizers/            Padronização e tratamento dos dados
+├── pipeline/               Etapas e execução do processo ETL
+├── test/                   Testes automatizados do projeto
+│
+├── .env                    Variáveis de ambiente locais
+├── .env.example            Modelo das variáveis de ambiente
+├── .gitignore              Arquivos e pastas ignorados pelo Git
+├── exceptions.py           Exceções personalizadas
+├── logging_config.py       Configuração do sistema de logs
+├── Makefile                Automação de comandos do projeto
+├── manage.py               Gerenciamento de comandos do Django
+├── pytest.ini              Configurações do Pytest
+├── requirements.txt        Dependências e bibliotecas do projeto
+└── README.md               Documentação principal do projeto
+
 ```
 
 ---
